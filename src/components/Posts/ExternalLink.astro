@@ -13,10 +13,11 @@ const isExternal =
 	})();
 ---
 
+<!-- biome-ignore lint/a11y/useAnchorContent: link text is provided by the slot content -->
 <a
 	href={href}
 	{...attributes}
-	{...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+	{...isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {}}
 	aria-label={attributes['aria-label'] ?? href}
 >
 	<slot />

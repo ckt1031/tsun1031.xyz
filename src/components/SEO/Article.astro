@@ -115,34 +115,34 @@ const structuredData = [
 	canonical={canonicalUrl}
 	description={description}
 	openGraph={{
-    basic: {
-      title: pageTitle,
-      type: 'article',
-      image: imageUrl,
-      url: canonicalUrl,
-    },
-    image: {
-      alt: pageTitle,
-      height: 630,
-      width: 1200,
-      ...(imageType ? { type: imageType } : {}),
-    },
-  }}
+		basic: {
+			title: pageTitle,
+			type: 'article',
+			image: imageUrl,
+			url: canonicalUrl,
+		},
+		image: {
+			alt: pageTitle,
+			height: 630,
+			width: 1200,
+			...(imageType ? { type: imageType } : {}),
+		},
+	}}
 	twitter={{
-    card: "summary_large_image",
-    creator: config.twitter,
-    description: description,
-    image: imageUrl,
-    imageAlt: pageTitle,
-    site: config.twitter,
-    title: pageTitle,
-  }}
+		card: 'summary_large_image',
+		creator: config.twitter,
+		description: description,
+		image: imageUrl,
+		imageAlt: pageTitle,
+		site: config.twitter,
+		title: pageTitle,
+	}}
 	extend={{
-    meta: [
-      ...openGraphArticleMeta,
-      { property: "og:description", content: description },
-      { property: "og:site_name", content: config.siteTitle },
-    ],
-  }}
+		meta: [
+			...openGraphArticleMeta,
+			{ property: 'og:description', content: description },
+			{ property: 'og:site_name', content: config.siteTitle },
+		],
+	}}
 />
 <StructuredData data={structuredData} />

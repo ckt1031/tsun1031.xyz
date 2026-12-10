@@ -27,9 +27,9 @@ const meta = {
 	<div class="flex flex-wrap gap-2 mt-5">
 		<!-- Loop through allTags and display each tag -->
 		{allTags.map((tag) => (
-        <a href={`/posts/tags/${tag}`} class="post-tag " data-astro-prefetch>
-          {tag}
-        </a>
-      ))}
+			<a href={`/posts/tags/${tag}`} class="post-tag " data-astro-prefetch>
+				{tag}
+			</a>
+		))}
 	</div>
 </MainLayout>

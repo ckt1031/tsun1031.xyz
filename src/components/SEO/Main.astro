@@ -67,32 +67,32 @@ const structuredData = [
 	description={description}
 	noindex={noindex}
 	openGraph={{
-    basic: {
-      title: pageTitle,
-      type,
-      image: imageUrl,
-    },
-    image: {
-      alt: pageTitle,
-      height: 630,
-		type: 'image/jpeg',
-      width: 1200,
-    },
-  }}
+		basic: {
+			title: pageTitle,
+			type,
+			image: imageUrl,
+		},
+		image: {
+			alt: pageTitle,
+			height: 630,
+			type: 'image/jpeg',
+			width: 1200,
+		},
+	}}
 	twitter={{
-    card: "summary_large_image",
-    creator: config.twitter,
-    image: imageUrl,
-    imageAlt: pageTitle,
-    site: config.twitter,
-    title: pageTitle,
-    description: description,
-  }}
+		card: 'summary_large_image',
+		creator: config.twitter,
+		image: imageUrl,
+		imageAlt: pageTitle,
+		site: config.twitter,
+		title: pageTitle,
+		description: description,
+	}}
 	extend={{
-    meta: [
-      { property: "og:description", content: description },
-      { property: "og:site_name", content: config.siteTitle },
-    ],
-  }}
+		meta: [
+			{ property: 'og:description', content: description },
+			{ property: 'og:site_name', content: config.siteTitle },
+		],
+	}}
 />
 <StructuredData data={structuredData} />

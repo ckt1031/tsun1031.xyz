@@ -37,26 +37,22 @@ const pathname = Astro.url.pathname;
 	>
 		<div class="flex flex-col gap-1">
 			{config.headbar.routes.map((item) => (
-          <a
-            href={item.href}
-            data-astro-prefetch
-            class:list={[
-              'nav-link flex w-full items-center justify-between px-3 py-2 text-base',
-              pathname === item.href ||
-              (item.href !== '/' && pathname.startsWith(item.href))
-                ? 'nav-link-active'
-                : 'text-stone-700 dark:text-stone-200',
-            ]}
-            data-mobile-menu-link
-          >
-            {item.name}
-            <Icon
-              name="bi:arrow-right"
-              size={18}
-              class="opacity-50"
-            />
-          </a>
-        ))}
+				<a
+					href={item.href}
+					data-astro-prefetch
+					class:list={[
+						'nav-link flex w-full items-center justify-between px-3 py-2 text-base',
+						pathname === item.href ||
+						(item.href !== '/' && pathname.startsWith(item.href))
+							? 'nav-link-active'
+							: 'text-stone-700 dark:text-stone-200',
+					]}
+					data-mobile-menu-link
+				>
+					{item.name}
+					<Icon name="bi:arrow-right" size={18} class="opacity-50" />
+				</a>
+			))}
 		</div>
 	</div>
 </details>

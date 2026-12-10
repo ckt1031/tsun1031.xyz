@@ -53,7 +53,7 @@ const tags = post.data.tags ?? [];
 		section={tags[0] ?? 'post'}
 		canonical={post.data.canonical}
 		image={image}
-		imageType={post.data.ogImage ? undefined : "image/jpeg"}
+		imageType={post.data.ogImage ? undefined : 'image/jpeg'}
 	/>
 	<article class="mb-20 w-full">
 		<header class="base-border mb-7 border-b pb-6">
@@ -67,12 +67,12 @@ const tags = post.data.tags ?? [];
 					{formatHongKongDate(post.data.published)}
 				</time>
 				{modifiedDate && (
-    				<time
-   					datetime={modifiedTime}
-   					title={formatHongKongDate(modifiedDate)}
-    				>
-       					Updated {formatHongKongShortDate(modifiedDate)}
-    				</time>
+					<time
+						datetime={modifiedTime}
+						title={formatHongKongDate(modifiedDate)}
+					>
+						Updated {formatHongKongShortDate(modifiedDate)}
+					</time>
 				)}
 			</div>
 			<h1 class="text-xl wrap-break-word font-extrabold md:text-2xl">
@@ -84,18 +84,18 @@ const tags = post.data.tags ?? [];
 				{post.data.description}
 			</p>
 			{tags.length > 0 && (
-          <div class="mt-5 flex flex-wrap gap-x-2 gap-y-1">
-            {tags.map((tag) => (
-              <a
-                class="text-sm font-medium text-neutral-600 hover:underline dark:text-neutral-400"
-                href={`/posts/tags/${tag}`}
-                data-astro-prefetch
-              >
-                #{tag}
-              </a>
-            ))}
-          </div>
-        )}
+				<div class="mt-5 flex flex-wrap gap-x-2 gap-y-1">
+					{tags.map((tag) => (
+						<a
+							class="text-sm font-medium text-neutral-600 hover:underline dark:text-neutral-400"
+							href={`/posts/tags/${tag}`}
+							data-astro-prefetch
+						>
+							#{tag}
+						</a>
+					))}
+				</div>
+			)}
 		</header>
 		<div class="blog-style">
 			<Content components={{ a: ExternalLink, table: MarkdownTable }} />
