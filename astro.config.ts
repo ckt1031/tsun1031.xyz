@@ -1,3 +1,4 @@
+import { napiImageService } from '@astrojs/image-napi';
 import { satteri } from '@astrojs/markdown-satteri';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
@@ -13,7 +14,6 @@ const SITE_URL = 'https://tsun1031.xyz';
 const vercelAdapter = vercel({
 	imageService: true,
 	staticHeaders: true,
-	devImageService: 'sharp',
 	webAnalytics: {
 		enabled: true,
 	},
@@ -47,6 +47,7 @@ export default defineConfig({
 		breakpoints: [640, 800],
 		domains: ['obs-cdn.tsun1031.xyz'],
 		responsiveStyles: true,
+		service: napiImageService(),
 	},
 	markdown: {
 		shikiConfig: {
